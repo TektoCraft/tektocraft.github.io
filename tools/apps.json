@@ -429,6 +429,42 @@
   "ios": null,
   "play": null
  },
+ "plantledger": {
+  "langs": [
+   "ja",
+   "en"
+  ],
+  "shots": {
+   "ja": 5,
+   "en": 5
+  },
+  "ios": null,
+  "play": null
+ },
+ "gomiboard": {
+  "langs": [
+   "ja",
+   "en"
+  ],
+  "shots": {
+   "en": 5,
+   "ja": 5
+  },
+  "ios": null,
+  "play": null
+ },
+ "hzgenerator": {
+  "langs": [
+   "ja",
+   "en"
+  ],
+  "shots": {
+   "ja": 5,
+   "en": 5
+  },
+  "ios": null,
+  "play": null
+ },
  "abab": {
   "langs": [
    "ja",

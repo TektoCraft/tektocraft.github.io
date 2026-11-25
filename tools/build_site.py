@@ -69,6 +69,16 @@ APPS = [
     dict(slug='dotsuisou', src='dot_suisou', policy='dotsuisou', ios=None, play=None, play_soon='app.tektocraft.dot_suisou',
          ios_json=os.path.join(APPS_SRC, 'dot_suisou/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'dot_suisou/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
+    # 植物管理帳・ごみ出しボード・Hzジェネレーター: 両ストアとも公開前。文面は ASC 用(store/site_listing.json)、画像は iPhone 6.3" 用。
+    dict(slug='plantledger', src='plant_ledger', policy='plantledger', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'plant_ledger/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'plant_ledger/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
+    dict(slug='gomiboard', src='gomi_board', policy='gomiboard', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'gomi_board/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'gomi_board/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
+    dict(slug='hzgenerator', src='hz_generator', policy='hzgenerator', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'hz_generator/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'hz_generator/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),
