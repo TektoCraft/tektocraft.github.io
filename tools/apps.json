@@ -427,7 +427,7 @@
    "en": 5
   },
   "ios": null,
-  "play": null
+  "play": "app.tektocraft.dot_suisou"
  },
  "plantledger": {
   "langs": [
@@ -438,8 +438,8 @@
    "ja": 5,
    "en": 5
   },
-  "ios": null,
-  "play": null
+  "ios": 6837037276,
+  "play": "app.tektocraft.plant_ledger"
  },
  "gomiboard": {
   "langs": [
@@ -451,7 +451,7 @@
    "ja": 5
   },
   "ios": null,
-  "play": null
+  "play": "app.tektocraft.gomi_board"
  },
  "hzgenerator": {
   "langs": [
@@ -462,8 +462,8 @@
    "ja": 5,
    "en": 5
   },
-  "ios": null,
-  "play": null
+  "ios": 6837037581,
+  "play": "app.tektocraft.hz_generator"
  },
  "abab": {
   "langs": [
