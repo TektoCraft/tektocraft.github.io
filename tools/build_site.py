@@ -61,9 +61,14 @@ APPS = [
     dict(slug='tasknote', src='task_note', policy='tasknote', ios=1451523462, play='app.tektocraft.task_note'),
     dict(slug='meguruboard', src='progress_board', policy='meguruboard', ios=None, play='app.tektocraft.progress_board'),
     # ストア公開前(審査中・提出準備中)は、ios=None / play=None + play_soon=True にして、「近日公開」と表示する。公開されたら、ID を入れる。
-    dict(slug='hzmetronome', src='hz_metronome', policy='hzmetronome', ios=None, play=None, play_soon='app.tektocraft.hz_metronome'),
-    dict(slug='kondate', src='kondate_kun', policy='kondate', ios=6835494771, play=None, play_soon='app.tektocraft.kondate_kun'),
-    dict(slug='eengei', src='e_engei', policy='eengei', ios=None, play=None, play_soon='app.tektocraft.e_bonsai'),
+    # Google Play で公開済み(2026-11-25 に、ストアのページが開くのを確認)。ios=None のものは「App Store は近日公開」と出る。
+    dict(slug='hzmetronome', src='hz_metronome', policy='hzmetronome', ios=None, play='app.tektocraft.hz_metronome'),
+    dict(slug='kondate', src='kondate_kun', policy='kondate', ios=6835494771, play='app.tektocraft.kondate_kun'),
+    dict(slug='eengei', src='e_engei', policy='eengei', ios=None, play='app.tektocraft.e_bonsai'),
+    # ドット水槽: 両ストアとも公開前(ASC は提出準備中、Play は未公開)。文面は ASC 用(淡水+海水。Android は淡水のみ)、画像は iPhone 6.3" 用。
+    dict(slug='dotsuisou', src='dot_suisou', policy='dotsuisou', ios=None, play=None, play_soon='app.tektocraft.dot_suisou',
+         ios_json=os.path.join(APPS_SRC, 'dot_suisou/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'dot_suisou/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),
@@ -136,7 +141,7 @@ def load_app(a):
     texts = {}
     ios = json.load(open(a['ios_json'], encoding='utf-8')) if a.get('ios_json') else {}
     ldir = os.path.join(base, 'listing') if base else None
-    for d in (sorted(os.listdir(ldir)) if ldir else []):
+    for d in (sorted(os.listdir(ldir)) if ldir and os.path.isdir(ldir) else []):  # ストア用の文面が iOS 用の JSON だけのアプリ(ドット水槽)は、listing が無い
         code = LOCALE.get(d)
         if not code:
             continue

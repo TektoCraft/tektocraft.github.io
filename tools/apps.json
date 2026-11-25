@@ -377,7 +377,7 @@
    "zh-hant": 5
   },
   "ios": null,
-  "play": null
+  "play": "app.tektocraft.hz_metronome"
  },
  "kondate": {
   "langs": [
@@ -387,7 +387,7 @@
    "ja": 6
   },
   "ios": 6835494771,
-  "play": null
+  "play": "app.tektocraft.kondate_kun"
  },
  "eengei": {
   "langs": [
@@ -413,6 +413,18 @@
    "ja": 6,
    "zh-hans": 6,
    "zh-hant": 6
+  },
+  "ios": null,
+  "play": "app.tektocraft.e_bonsai"
+ },
+ "dotsuisou": {
+  "langs": [
+   "ja",
+   "en"
+  ],
+  "shots": {
+   "ja": 5,
+   "en": 5
   },
   "ios": null,
   "play": null
