@@ -81,15 +81,15 @@ APPS = [
          shots_dir=os.path.join(APPS_SRC, 'hz_generator/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
     # 2026-11-28 追加: 公開前の新アプリ 3 本(App Store・Google Play ともに「近日公開」と出る。公開されたら ios / play に ID を入れ、play_soon を外す)。
     # 文面は各アプリの store/site_listing.json(ja・en)、画像は store/ios/<言語>/iphone63/。チューナーの画像は、言語フォルダができたら自動で出る。
-    dict(slug='hitotose', src='line_a_day', policy='hitotose', ios=None, play=None, play_soon=True,
-         ios_json=os.path.join(APPS_SRC, 'line_a_day/store/site_listing.json'),
-         shots_dir=os.path.join(APPS_SRC, 'line_a_day/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7))),
+    dict(slug='hitotose', src='hitotose', policy='hitotose', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'hitotose/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'hitotose/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7))),
     dict(slug='itotake', src='itotake_tuner', policy='itotake', ios=None, play=None, play_soon=True,
          ios_json=os.path.join(APPS_SRC, 'itotake_tuner/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'itotake_tuner/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
-    dict(slug='subdaybook', src='sub_almanac', policy='subdaybook', ios=None, play=None, play_soon=True,
-         ios_json=os.path.join(APPS_SRC, 'sub_almanac/store/site_listing.json'),
-         shots_dir=os.path.join(APPS_SRC, 'sub_almanac/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6)),
+    dict(slug='subdaybook', src='subdaybook', policy='subdaybook', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'subdaybook/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'subdaybook/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6)),
          shots_alias={'en': 'en-US'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
