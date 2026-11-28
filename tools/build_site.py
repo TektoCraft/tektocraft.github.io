@@ -66,14 +66,14 @@ APPS = [
     dict(slug='kondate', src='kondate_kun', policy='kondate', ios=6835494771, play='app.tektocraft.kondate_kun'),
     dict(slug='eengei', src='e_engei', policy='eengei', ios=None, play='app.tektocraft.e_bonsai'),
     # ドット水槽: Google Play は公開済み(2026-11-25 確認)、App Store は審査中。文面は ASC 用(淡水+海水。Android は淡水のみ)、画像は iPhone 6.3" 用。
-    dict(slug='dotsuisou', src='dot_suisou', policy='dotsuisou', ios=None, play='app.tektocraft.dot_suisou',
+    dict(slug='dotsuisou', src='dot_suisou', policy='dotsuisou', ios=6837036591, play='app.tektocraft.dot_suisou',
          ios_json=os.path.join(APPS_SRC, 'dot_suisou/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'dot_suisou/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
     # 植物管理帳・ごみ出しボード・Hzジェネレーター: Play は 3 本とも公開済み、App Store は植物管理帳・Hz が公開済み、ごみ出しは審査中(2026-11-25 確認)。文面は ASC 用(store/site_listing.json)、画像は iPhone 6.3" 用。
     dict(slug='plantledger', src='plant_ledger', policy='plantledger', ios=6837037276, play='app.tektocraft.plant_ledger',
          ios_json=os.path.join(APPS_SRC, 'plant_ledger/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'plant_ledger/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
-    dict(slug='gomiboard', src='gomi_board', policy='gomiboard', ios=None, play='app.tektocraft.gomi_board',
+    dict(slug='gomiboard', src='gomi_board', policy='gomiboard', ios=6837036200, play='app.tektocraft.gomi_board',
          ios_json=os.path.join(APPS_SRC, 'gomi_board/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'gomi_board/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
     dict(slug='hzgenerator', src='hz_generator', policy='hzgenerator', ios=6837037581, play='app.tektocraft.hz_generator',
