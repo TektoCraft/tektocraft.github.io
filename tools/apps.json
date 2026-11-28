@@ -465,6 +465,68 @@
   "ios": 6837037581,
   "play": "app.tektocraft.hz_generator"
  },
+ "hitotose": {
+  "langs": [
+   "ja",
+   "en"
+  ],
+  "shots": {
+   "en": 6,
+   "ja": 6
+  },
+  "ios": null,
+  "play": null
+ },
+ "itotake": {
+  "langs": [
+   "ja",
+   "en",
+   "de",
+   "fr",
+   "pt",
+   "ko",
+   "zh-hans",
+   "zh-hant"
+  ],
+  "shots": {
+   "de": 0,
+   "en": 0,
+   "fr": 0,
+   "ja": 0,
+   "ko": 0,
+   "pt": 0,
+   "zh-hans": 0,
+   "zh-hant": 0
+  },
+  "ios": null,
+  "play": null
+ },
+ "subdaybook": {
+  "langs": [
+   "ja",
+   "en",
+   "de",
+   "fr",
+   "pt",
+   "it",
+   "ko",
+   "zh-hans",
+   "zh-hant"
+  ],
+  "shots": {
+   "de": 0,
+   "en": 5,
+   "fr": 0,
+   "it": 5,
+   "ja": 5,
+   "ko": 5,
+   "pt": 0,
+   "zh-hans": 5,
+   "zh-hant": 5
+  },
+  "ios": null,
+  "play": null
+ },
  "abab": {
   "langs": [
    "ja",

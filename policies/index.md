@@ -23,3 +23,6 @@ title: App Policies
 - [ごみ出しボード / Trash Day Board — プライバシーポリシー / Privacy Policy](gomiboard/)
 - [ドット水槽 / Dot Aquarium — プライバシーポリシー / Privacy Policy](dotsuisou/)
 - [Hzジェネレーター / Hz Generator: Tone & Noise — プライバシーポリシー / Privacy Policy](hzgenerator/)
+- [ひととせ / Hitotose: 1 Line Diary — プライバシーポリシー / Privacy Policy](hitotose/)
+- [糸竹チューナー / Itotake Multi-Instrument Tuner — プライバシーポリシー / Privacy Policy](itotake/)
+- [サブスク帳簿 / Renewal Daybook — プライバシーポリシー / Privacy Policy](subdaybook/)

@@ -79,6 +79,18 @@ APPS = [
     dict(slug='hzgenerator', src='hz_generator', policy='hzgenerator', ios=6837037581, play='app.tektocraft.hz_generator',
          ios_json=os.path.join(APPS_SRC, 'hz_generator/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'hz_generator/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
+    # 2026-11-28 追加: 公開前の新アプリ 3 本(App Store・Google Play ともに「近日公開」と出る。公開されたら ios / play に ID を入れ、play_soon を外す)。
+    # 文面は各アプリの store/site_listing.json(ja・en)、画像は store/ios/<言語>/iphone63/。チューナーの画像は、言語フォルダができたら自動で出る。
+    dict(slug='hitotose', src='line_a_day', policy='hitotose', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'line_a_day/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'line_a_day/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7))),
+    dict(slug='itotake', src='wayo_tuner', policy='itotake', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'wayo_tuner/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'wayo_tuner/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7))),
+    dict(slug='subdaybook', src='sub_almanac', policy='subdaybook', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'sub_almanac/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'sub_almanac/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6)),
+         shots_alias={'en': 'en-US'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),
@@ -339,6 +351,7 @@ def main():
             if a.get('shots_dir'):
                 # ストア用の画像(<言語>/1.png ...)。サイトの言語コードを、フォルダ名(zh-hans → zh-Hans)に直す。
                 key = next((k for k, v in IOS_KEYS.items() if v == code), code)
+                key = a.get('shots_alias', {}).get(key, key)  # フォルダ名が違うアプリ(en → en-US など)
                 files = [os.path.join(a['shots_dir'], key, n) for n in a['shots_names'] if os.path.exists(os.path.join(a['shots_dir'], key, n))]
                 urls = []
                 for n, f in enumerate(files, 1):
