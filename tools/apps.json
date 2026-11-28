@@ -490,13 +490,13 @@
   ],
   "shots": {
    "de": 0,
-   "en": 0,
+   "en": 6,
    "fr": 0,
    "ja": 6,
-   "ko": 0,
+   "ko": 6,
    "pt": 0,
-   "zh-hans": 0,
-   "zh-hant": 0
+   "zh-hans": 6,
+   "zh-hant": 6
   },
   "ios": null,
   "play": null
