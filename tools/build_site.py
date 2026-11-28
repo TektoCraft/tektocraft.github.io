@@ -86,7 +86,7 @@ APPS = [
          shots_dir=os.path.join(APPS_SRC, 'line_a_day/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7))),
     dict(slug='itotake', src='itotake_tuner', policy='itotake', ios=None, play=None, play_soon=True,
          ios_json=os.path.join(APPS_SRC, 'itotake_tuner/store/site_listing.json'),
-         shots_dir=os.path.join(APPS_SRC, 'itotake_tuner/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7))),
+         shots_dir=os.path.join(APPS_SRC, 'itotake_tuner/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6))),
     dict(slug='subdaybook', src='sub_almanac', policy='subdaybook', ios=None, play=None, play_soon=True,
          ios_json=os.path.join(APPS_SRC, 'sub_almanac/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'sub_almanac/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6)),
