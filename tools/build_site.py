@@ -91,6 +91,11 @@ APPS = [
          ios_json=os.path.join(APPS_SRC, 'subdaybook/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'subdaybook/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 6)),
          shots_alias={'en': 'en-US'}),
+    # 2026-12-03 追加: せーの / Seeno(マルチストップウォッチ)。公開前(「近日公開」)。公開されたら ios / play に ID を入れ、play_soon を外す。
+    dict(slug='seeno', src='multi_stopwatch', policy='seeno', ios=None, play='app.tektocraft.seeno',
+         ios_json=os.path.join(APPS_SRC, 'multi_stopwatch/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'multi_stopwatch/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
+         shots_alias={'en': 'en-US'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),
