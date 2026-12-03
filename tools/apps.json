@@ -475,7 +475,7 @@
    "ja": 6
   },
   "ios": null,
-  "play": null
+  "play": "app.tektocraft.hitotose"
  },
  "itotake": {
   "langs": [
@@ -499,7 +499,7 @@
    "zh-hant": 5
   },
   "ios": null,
-  "play": null
+  "play": "app.tektocraft.itotake_tuner"
  },
  "subdaybook": {
   "langs": [
@@ -525,7 +525,7 @@
    "zh-hant": 5
   },
   "ios": null,
-  "play": null
+  "play": "app.tektocraft.subdaybook"
  },
  "abab": {
   "langs": [
