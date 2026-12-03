@@ -59,12 +59,12 @@ APPS = [
     dict(slug='dailyrhythm', src='snare_lab', policy='dailyrhythm', ios=6832241980, play='app.tektocraft.snare_lab'),
     dict(slug='pin2048', src='pin_2048', policy='pin2048', ios=None, play='app.tektocraft.pin_2048'),
     dict(slug='tasknote', src='task_note', policy='tasknote', ios=1451523462, play='app.tektocraft.task_note'),
-    dict(slug='meguruboard', src='progress_board', policy='meguruboard', ios=None, play='app.tektocraft.progress_board'),
+    dict(slug='meguruboard', src='progress_board', policy='meguruboard', ios=6835254852, play='app.tektocraft.progress_board'),
     # ストア公開前(審査中・提出準備中)は、ios=None / play=None + play_soon=True にして、「近日公開」と表示する。公開されたら、ID を入れる。
     # Google Play で公開済み(2026-11-25 に、ストアのページが開くのを確認)。ios=None のものは「App Store は近日公開」と出る。
-    dict(slug='hzmetronome', src='hz_metronome', policy='hzmetronome', ios=None, play='app.tektocraft.hz_metronome'),
+    dict(slug='hzmetronome', src='hz_metronome', policy='hzmetronome', ios=6835494361, play='app.tektocraft.hz_metronome'),
     dict(slug='kondate', src='kondate_kun', policy='kondate', ios=6835494771, play='app.tektocraft.kondate_kun'),
-    dict(slug='eengei', src='e_engei', policy='eengei', ios=None, play='app.tektocraft.e_bonsai'),
+    dict(slug='eengei', src='e_engei', policy='eengei', ios=6836133064, play='app.tektocraft.e_bonsai'),
     # ドット水槽: Google Play は公開済み(2026-11-25 確認)、App Store は審査中。文面は ASC 用(淡水+海水。Android は淡水のみ)、画像は iPhone 6.3" 用。
     dict(slug='dotsuisou', src='dot_suisou', policy='dotsuisou', ios=6837036591, play='app.tektocraft.dot_suisou',
          ios_json=os.path.join(APPS_SRC, 'dot_suisou/store/site_listing.json'),
