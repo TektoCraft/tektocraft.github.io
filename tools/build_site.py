@@ -96,6 +96,11 @@ APPS = [
          ios_json=os.path.join(APPS_SRC, 'multi_stopwatch/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'multi_stopwatch/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US'}),
+    # 2026-12-05 追加: ミミコピアノ / MimicoPiano。公開前(「近日公開」)。公開されたら ios / play に ID を入れ、play_soon を外す。
+    dict(slug='mimico', src='mimi_copy', policy='mimico', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'mimi_copy/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'mimi_copy/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
+         shots_alias={'en': 'en-US'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),

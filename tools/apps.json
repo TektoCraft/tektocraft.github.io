@@ -561,6 +561,42 @@
   "ios": null,
   "play": "app.tektocraft.seeno"
  },
+ "mimico": {
+  "langs": [
+   "ja",
+   "en",
+   "de",
+   "fr",
+   "es",
+   "pt",
+   "it",
+   "ru",
+   "ko",
+   "zh-hans",
+   "zh-hant",
+   "ar",
+   "th",
+   "hi"
+  ],
+  "shots": {
+   "ar": 0,
+   "de": 0,
+   "en": 6,
+   "es": 0,
+   "fr": 0,
+   "hi": 6,
+   "it": 6,
+   "ja": 6,
+   "ko": 6,
+   "pt": 0,
+   "ru": 6,
+   "th": 6,
+   "zh-hans": 6,
+   "zh-hant": 6
+  },
+  "ios": null,
+  "play": null
+ },
  "abab": {
   "langs": [
    "ja",
