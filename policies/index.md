@@ -27,3 +27,4 @@ title: App Policies
 - [糸竹チューナー / Itotake Multi-Instrument Tuner — プライバシーポリシー / Privacy Policy](itotake/)
 - [サブスク帳簿 / Renewal Daybook — プライバシーポリシー / Privacy Policy](subdaybook/)
 - [ミミコピアノ / MimicoPiano — プライバシーポリシー / Privacy Policy](mimico/)
+- [ドットスナップ / Pixel Snap — プライバシーポリシー / Privacy Policy](dotsnap/)

@@ -101,6 +101,11 @@ APPS = [
          ios_json=os.path.join(APPS_SRC, 'mimi_copy/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'mimi_copy/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US'}),
+    # 2026-12-07 追加: ドットスナップ / Pixel Snap。公開前(「近日公開」)。公開されたら ios / play に ID を入れ、play_soon を外す。
+    dict(slug='dotsnap', src='dot_snap', policy='dotsnap', ios=None, play=None, play_soon=True,
+         ios_json=os.path.join(APPS_SRC, 'dot_snap/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'dot_snap/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
+         shots_alias={'en': 'en-US'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),
