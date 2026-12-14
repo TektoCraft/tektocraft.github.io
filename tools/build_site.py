@@ -55,7 +55,7 @@ APPS = [
          ios_json=os.path.join(DEV, 'LifeLog/docs/listing-next.json'),
          icon=os.path.join(DEV, 'LifeLog/docs/icon/final/AppIcon-1024.png'),
          shots_dir=os.path.join(DEV, 'LifeLog/docs/store-images'), shots_names=('shot_1.png', 'shot_2.png', 'shot_3.png', 'shot_4.png')),
-    dict(slug='huelab', src='color_sense', policy='huelab', ios=None, play='app.tektocraft.color_sense'),
+    dict(slug='huelab', src='color_sense', policy='huelab', ios=6831681722, play='app.tektocraft.color_sense'),
     dict(slug='dailyrhythm', src='snare_lab', policy='dailyrhythm', ios=6832241980, play='app.tektocraft.snare_lab'),
     dict(slug='pin2048', src='pin_2048', policy='pin2048', ios=None, play='app.tektocraft.pin_2048'),
     dict(slug='tasknote', src='task_note', policy='tasknote', ios=1451523462, play='app.tektocraft.task_note'),
@@ -96,18 +96,26 @@ APPS = [
          ios_json=os.path.join(APPS_SRC, 'multi_stopwatch/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'multi_stopwatch/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US'}),
-    # 2026-12-05 追加: ミミコピアノ / MimicoPiano。公開前(「近日公開」)。公開されたら ios / play に ID を入れ、play_soon を外す。
-    dict(slug='mimico', src='mimi_copy', policy='mimico', ios=None, play=None, play_soon=True,
+    # 2026-12-05 追加: ミミコピアノ / MimicoPiano。両ストアで公開済み(2026-12-15 確認)。
+    dict(slug='mimico', src='mimi_copy', policy='mimico', ios=6843355614, play='app.tektocraft.mimi_copy',
          ios_json=os.path.join(APPS_SRC, 'mimi_copy/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'mimi_copy/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US'}),
-    # 2026-12-07 追加: ドットスナップ / Pixel Snap。公開前(「近日公開」)。公開されたら ios / play に ID を入れ、play_soon を外す。
-    dict(slug='dotsnap', src='dot_snap', policy='dotsnap', ios=None, play=None, play_soon=True,
+    # 2026-12-07 追加: ドットスナップ / Pixel Snap。両ストアで公開済み(2026-12-15 確認)。
+    dict(slug='dotsnap', src='dot_snap', policy='dotsnap', ios=6844325988, play='app.tektocraft.dot_snap',
          ios_json=os.path.join(APPS_SRC, 'dot_snap/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'dot_snap/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US'}),
-    # 2026-12-14 追加: まどりロジック / Madori Logic。Google Play は公開済み、App Store は審査中(公開されたら ios に 6846757736 を入れる)。
-    dict(slug='madori', src='madori_puzzle', policy='madori', ios=None, play='app.tektocraft.madori_puzzle',
+    # 2026-12-15 追加: Glassify と Penline。App Store は公開済み。Google Play は Glassify が公開済み、Penline はまだ(公開されたら play に app.tektocraft.coloring_page を入れ、play_soon を外す)。
+    dict(slug='glassify', src='stained_glass', policy='glassify', ios=6845536041, play='app.tektocraft.stained_glass',
+         ios_json=os.path.join(APPS_SRC, 'stained_glass/store/site_listing.json'),
+         shots_dir=os.path.join(APPS_SRC, 'stained_glass/store/ios'), shots_names=tuple(f'iphone63/{n}.jpg' for n in range(1, 7)),
+         shots_alias={'en': 'en-US'}),
+    dict(slug='penline', src='coloring_page', policy='penline', ios=6845536087, play=None, play_soon=True,
+         shots_dir=os.path.join(APPS_SRC, 'coloring_page/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
+         shots_alias={'en': 'en-US'}),
+    # 2026-12-14 追加: まどりロジック / Madori Logic。両ストアで公開済み(2026-12-15 確認)。
+    dict(slug='madori', src='madori_puzzle', policy='madori', ios=6846757736, play='app.tektocraft.madori_puzzle',
          shots_dir=os.path.join(APPS_SRC, 'madori_puzzle/store/android'), shots_names=tuple(f'phone/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US', 'ja': 'ja-JP'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。

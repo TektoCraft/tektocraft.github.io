@@ -236,7 +236,7 @@
    "zh-hans": 6,
    "zh-hant": 6
   },
-  "ios": null,
+  "ios": 6831681722,
   "play": "app.tektocraft.color_sense"
  },
  "dailyrhythm": {
@@ -594,8 +594,8 @@
    "zh-hans": 6,
    "zh-hant": 6
   },
-  "ios": null,
-  "play": null
+  "ios": 6843355614,
+  "play": "app.tektocraft.mimi_copy"
  },
  "dotsnap": {
   "langs": [
@@ -630,7 +630,79 @@
    "zh-hans": 6,
    "zh-hant": 6
   },
-  "ios": null,
+  "ios": 6844325988,
+  "play": "app.tektocraft.dot_snap"
+ },
+ "glassify": {
+  "langs": [
+   "ja",
+   "en",
+   "de",
+   "fr",
+   "es",
+   "pt",
+   "it",
+   "ru",
+   "ko",
+   "zh-hans",
+   "zh-hant",
+   "ar",
+   "th",
+   "hi"
+  ],
+  "shots": {
+   "ar": 0,
+   "de": 0,
+   "en": 6,
+   "es": 0,
+   "fr": 0,
+   "hi": 6,
+   "it": 6,
+   "ja": 6,
+   "ko": 6,
+   "pt": 0,
+   "ru": 6,
+   "th": 6,
+   "zh-hans": 6,
+   "zh-hant": 6
+  },
+  "ios": 6845536041,
+  "play": "app.tektocraft.stained_glass"
+ },
+ "penline": {
+  "langs": [
+   "ja",
+   "en",
+   "de",
+   "fr",
+   "es",
+   "pt",
+   "it",
+   "ru",
+   "ko",
+   "zh-hans",
+   "zh-hant",
+   "ar",
+   "th",
+   "hi"
+  ],
+  "shots": {
+   "ar": 0,
+   "de": 0,
+   "en": 6,
+   "es": 0,
+   "fr": 0,
+   "hi": 6,
+   "it": 6,
+   "ja": 6,
+   "ko": 6,
+   "pt": 0,
+   "ru": 6,
+   "th": 6,
+   "zh-hans": 6,
+   "zh-hant": 6
+  },
+  "ios": 6845536087,
   "play": null
  },
  "madori": {
@@ -666,7 +738,7 @@
    "zh-hans": 0,
    "zh-hant": 0
   },
-  "ios": null,
+  "ios": 6846757736,
   "play": "app.tektocraft.madori_puzzle"
  },
  "abab": {
