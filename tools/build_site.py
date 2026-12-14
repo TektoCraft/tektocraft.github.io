@@ -106,6 +106,10 @@ APPS = [
          ios_json=os.path.join(APPS_SRC, 'dot_snap/store/site_listing.json'),
          shots_dir=os.path.join(APPS_SRC, 'dot_snap/store/ios'), shots_names=tuple(f'iphone63/{n}.png' for n in range(1, 7)),
          shots_alias={'en': 'en-US'}),
+    # 2026-12-14 追加: まどりロジック / Madori Logic。Google Play は公開済み、App Store は審査中(公開されたら ios に 6846757736 を入れる)。
+    dict(slug='madori', src='madori_puzzle', policy='madori', ios=None, play='app.tektocraft.madori_puzzle',
+         shots_dir=os.path.join(APPS_SRC, 'madori_puzzle/store/android'), shots_names=tuple(f'phone/{n}.png' for n in range(1, 7)),
+         shots_alias={'en': 'en-US', 'ja': 'ja-JP'}),
     # iOS のみ(Android 版なし)。アイコンとスクリーンショットは、ABAB のリポジトリから。
     dict(slug='abab', src=None, policy='abab', ios=1460811673, play=None,
          ios_json=os.path.join(DEV, 'ABAB/docs/listing-2.0.0.json'),
