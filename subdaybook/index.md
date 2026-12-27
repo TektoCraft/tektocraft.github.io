@@ -4,7 +4,7 @@ title: サブスク帳簿 / Renewal Daybook プライバシーポリシー
 
 # サブスク帳簿(Renewal Daybook)プライバシーポリシー
 
-最終更新日: 2026年11月28日
+最終更新日: 2026年12月27日
 
 開発者: 本アプリのストア掲載(App Store / Google Play)に表示されている開発者(以下「開発者」)
 連絡先: tektocraft.apps@gmail.com
@@ -44,7 +44,7 @@ title: サブスク帳簿 / Renewal Daybook プライバシーポリシー
 ### 同意と選択
 
 - iOS では、他社のアプリや Web サイトをまたいだトラッキングについて、アプリの起動後に許可の確認が表示されます。許可しない場合も、本アプリを利用できます(広告は表示されることがありますが、広告識別子は利用されません)。許可の設定は、端末の「設定」>「プライバシーとセキュリティ」>「トラッキング」から変更できます。
-- 欧州経済領域(EEA)、英国、スイスの利用者には、広告の取り扱いに関する同意の画面が表示されます。同意の設定は、本アプリの「設定」から、あとで変更できます。
+- 欧州経済領域(EEA)、英国、スイスの利用者には、広告の取り扱いに関する同意の画面が表示されます(iOS では、トラッキングを許可した場合に限ります。許可しない場合、これらの地域では広告が表示されないことがあります)。同意の設定は、本アプリの「設定」から、あとで変更できます。
 - パーソナライズ広告は、端末の設定や Google の広告設定(https://myadcenter.google.com/)で変更できます。
 
 ## 4. 第三者への提供
@@ -67,7 +67,7 @@ tektocraft.apps@gmail.com
 
 # Renewal Daybook (サブスク帳簿) Privacy Policy
 
-Last updated: November 28, 2026
+Last updated: December 27, 2026
 
 Developer: the developer shown on the App's App Store / Google Play listing ("the Developer")
 Contact: tektocraft.apps@gmail.com
@@ -105,7 +105,7 @@ How this information is handled is governed by Google's Privacy Policy (https://
 ### Consent and choices
 
 - On iOS, a permission prompt about tracking across other companies' apps and websites is shown after launch. You can use the App if you decline (ads may still be shown, but the advertising identifier is not used). You can change this in Settings > Privacy & Security > Tracking.
-- Users in the European Economic Area, the United Kingdom and Switzerland are shown a consent screen about advertising. You can change your choice later in the App's settings.
+- Users in the European Economic Area, the United Kingdom and Switzerland are shown a consent screen about advertising (on iOS, only if you allow tracking; if you do not, ads may not be shown in these regions). You can change your choice later in the App's settings.
 - You can manage personalized ads in your device settings and in Google's ad settings (https://myadcenter.google.com/).
 
 ## 4. Disclosure to third parties
